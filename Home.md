@@ -1,5 +1,7 @@
 流量山 永久域名
 
+手机用户请截图保存
+
 www.liuliang3.com
 近期备用域名：
 seapp.top
