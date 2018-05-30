@@ -1,9 +1,14 @@
-流量山 永久域名
+瓜瓜热 永久域名
 
 手机用户请截图保存
-
+guaguare.com
 www.liuliang3.com
 近期备用域名：
+
+akk2.com
+
+he2e.com
+
 seapp.top
 
 seapp2.top
@@ -48,9 +53,7 @@ luluge.gq
 luluge.ga
 
 lvdh.tk
-
 lvdh.ml
-
 lvdh.cf
 lvdh.gq
 lvdh.ga
