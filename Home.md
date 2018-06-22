@@ -1,8 +1,16 @@
 瓜瓜热 永久域名
 
 手机用户请截图保存
+手机用户请截图保存
+手机用户请截图保存
 guaguare.com
 www.liuliang3.com
+防屏蔽域名
+av2aa.com
+
+跳转防屏蔽域名
+dee.com    54h5.com
+
 近期备用域名：
 
 gaga1.us
