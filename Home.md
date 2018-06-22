@@ -5,6 +5,12 @@ guaguare.com
 www.liuliang3.com
 近期备用域名：
 
+gaga1.us
+
+gaga2.us
+
+gaga3.us
+
 akk2.com
 
 he2e.com
